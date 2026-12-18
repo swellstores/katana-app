@@ -2,7 +2,7 @@
   "$schema": "https://json.swell.store/content.json",
   "collection": "syncs",
   "label": "Katana tasks",
-  "description": "Stock syncs from Katana, order syncs and product exports to Katana, run step by step",
+  "description": "Stock syncs from Katana, and order and product exports to Katana",
   "fields": [
     {
       "id": "type",
@@ -76,7 +76,7 @@
       "id": "date_from",
       "label": "Orders created on or after",
       "type": "date",
-      "description": "Order syncs only. Optional; leave empty to send every paid order that isn't in Katana yet."
+      "description": "Leave empty to send every paid order that isn't in Katana yet"
     },
     {
       "id": "checked",
@@ -109,7 +109,7 @@
       "label": "SKUs on several Swell items",
       "type": "tags",
       "readonly": true,
-      "description": "Katana SKUs used by more than one Swell product or variant. Their stock isn't synced until each SKU is on one Swell product or variant."
+      "description": "Their stock isn't synced until each SKU is on one Swell product or variant"
     },
     {
       "id": "failed",
@@ -131,7 +131,7 @@
       "type": "collection",
       "readonly": true,
       "item_label": "product",
-      "description": "Swell products and variants whose stock this sync changed. Up to 2000 rows are kept.",
+      "description": "Up to 2000 rows are kept",
       "fields": [
         {
           "id": "product",
@@ -317,7 +317,7 @@
                 "id": "date_from",
                 "label": "Created on or after",
                 "type": "date",
-                "description": "Optional. Leave empty to send every undelivered order that isn't in Katana yet. Each sales order commits stock in Katana until it's delivered there, so set a date to skip old orders."
+                "description": "Leave empty to send every undelivered order that isn't in Katana yet. Each sales order commits stock in Katana until it's delivered there, so set a date to skip old orders."
               }
             ]
           }
@@ -329,7 +329,7 @@
           "loading_label": "Starting the product export...",
           "modal": {
             "title": "Create products in Katana",
-            "description": "For every Swell product with stock tracking on, creates the Katana product with its variants (matched by SKU; SKUs already in Katana are not created again). Then, for variants that have no stock in Katana at the location, adds a stock adjustment so Katana stock equals the Swell stock. Items without a SKU are skipped. After this, Katana is the source of truth for stock again.",
+            "description": "Creates every Swell product with stock tracking on in Katana, with its variants. SKUs already in Katana and items without a SKU are skipped. Variants with no Katana stock at the location get the Swell stock. After this, Katana is the source of truth for stock again.",
             "submit_label": "Create"
           }
         }

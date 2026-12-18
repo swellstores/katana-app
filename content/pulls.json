@@ -2,7 +2,7 @@
   "$schema": "https://json.swell.store/content.json",
   "collection": "pulls",
   "label": "Katana pulls",
-  "description": "Each record is one 5-minute check that changed something in Swell, or one that continues on the next run",
+  "description": "15-minute checks that changed something in Swell or continue on the next run",
   "fields": [
     {
       "id": "source",
@@ -41,7 +41,7 @@
       "label": "Updated in Swell",
       "type": "number",
       "readonly": true,
-      "description": "Swell orders (status, tracking, shipment) or stock levels updated"
+      "description": "Orders (status, tracking, shipment) or stock levels"
     },
     {
       "id": "not_found",
@@ -55,7 +55,7 @@
       "label": "SKUs on several Swell items",
       "type": "tags",
       "readonly": true,
-      "description": "Katana SKUs used by more than one Swell product or variant. Their stock isn't synced until each SKU is on one Swell product or variant."
+      "description": "Their stock isn't synced until each SKU is on one Swell product or variant"
     },
     {
       "id": "failed",
@@ -69,7 +69,7 @@
       "type": "collection",
       "readonly": true,
       "item_label": "product",
-      "description": "Swell products and variants whose stock this check changed. Up to 2000 rows are kept.",
+      "description": "Up to 2000 rows are kept",
       "fields": [
         {
           "id": "product",
