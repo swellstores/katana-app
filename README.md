@@ -178,14 +178,14 @@ swell logs --type function -s order-events
 - **Test scaffold:** `@cloudflare/vitest-pool-workers` is pinned to `~0.12.21`, the last version that works with vitest 3.2. `test/helpers/mock-request.ts` was adjusted so it type-checks (the scaffold spreads `URLSearchParams`, which the workers lib doesn't type as iterable).
 - **Assets:**
   - `assets/icon.png` is Katana's official app icon ("kt" on lime), 512×512 PNG. It's Katana's trademark, used to identify the integration.
-  - `assets/screenshots/` holds the four listing images referenced from `images` in `swell.json`, 3200×1800 PNG each, in the same style as the other Swell integration listings (headline, recreated dashboard, numbered callouts):
+  - `assets/screenshots/` holds the four listing images referenced from `images` in `swell.json`, 3200×1800 PNG each:
 
     | File | Title | Shows |
     |---|---|---|
-    | `1-settings.png` | Connected in a few minutes | App settings with the API key (secret field) and Location ID |
-    | `2-katana-tasks.png` | Big syncs, step by step | **Katana tasks** list with the three start buttons and task progress |
-    | `3-katana-pulls.png` | Updates from Katana every 15 minutes | **Katana pulls** list with the stock and sales order checks |
-    | `4-stock-from-katana.png` | Stock that follows Katana | A product's stock history with a "Katana stock sync (location …)" adjustment |
+    | `1-cover.png` | Katana for Swell | Paid orders become sales orders in Katana, and tracking and stock come back to Swell. |
+    | `2-how-it-works.png` | Sell in Swell, make and ship in Katana | Paid orders go to Katana with items matched by SKU. The app checks Katana every 15 minutes for tracking and stock. |
+    | `3-order-status.png` | Delivered in Katana, fulfilled in Swell | Each order shows its Katana sales order, status and tracking number. Once it's delivered in Katana, its Swell shipment is created. |
+    | `4-stock-changes.png` | Swell stock that follows Katana | Stock at your Katana location is copied to Swell by SKU, and every check lists the products it changed. |
 
 ## License
 

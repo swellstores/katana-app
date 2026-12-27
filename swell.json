@@ -13,28 +13,28 @@
 	],
 	"images": [
 		{
-			"id": "settings",
-			"title": "Connected in a few minutes",
-			"description": "Paste a Katana API key and enter the ID of the location that ships your orders.",
-			"image_src": "assets/screenshots/1-settings.png"
+			"id": "cover",
+			"title": "Katana for Swell",
+			"description": "Paid orders become sales orders in Katana, and tracking and stock come back to Swell.",
+			"image_src": "assets/screenshots/1-cover.png"
 		},
 		{
-			"id": "katana-tasks",
-			"title": "Big syncs, step by step",
-			"description": "Sync all stock from Katana, send existing orders, or create your products in Katana, with live progress.",
-			"image_src": "assets/screenshots/2-katana-tasks.png"
+			"id": "how-it-works",
+			"title": "Sell in Swell, make and ship in Katana",
+			"description": "Paid orders go to Katana with items matched by SKU. The app checks Katana every 15 minutes for tracking and stock.",
+			"image_src": "assets/screenshots/2-how-it-works.png"
 		},
 		{
-			"id": "katana-pulls",
-			"title": "Updates from Katana every 15 minutes",
-			"description": "Order status, tracking and stock come back to Swell on their own, and every change is logged.",
-			"image_src": "assets/screenshots/3-katana-pulls.png"
+			"id": "order-status",
+			"title": "Delivered in Katana, fulfilled in Swell",
+			"description": "Each order shows its Katana sales order, status and tracking number. Once it's delivered in Katana, its Swell shipment is created.",
+			"image_src": "assets/screenshots/3-order-status.png"
 		},
 		{
-			"id": "stock-from-katana",
-			"title": "Stock that follows Katana",
-			"description": "Swell stock is adjusted to Katana inventory at your location, with a note on every change.",
-			"image_src": "assets/screenshots/4-stock-from-katana.png"
+			"id": "stock-changes",
+			"title": "Swell stock that follows Katana",
+			"description": "Stock at your Katana location is copied to Swell by SKU, and every check lists the products it changed.",
+			"image_src": "assets/screenshots/4-stock-changes.png"
 		}
 	]
 }
